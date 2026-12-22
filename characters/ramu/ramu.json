@@ -1,0 +1,49 @@
+{
+  "character": "Ramu Kaka",
+  "format": "WebM VP9 transparent (yuva420p), no audio - TTS alag lagega",
+  "fps": 24,
+  "clips": [
+    {
+      "file": "ramu-left-talking.webm",
+      "width": 346,
+      "height": 720,
+      "frames": 103,
+      "bytes": 168307
+    },
+    {
+      "file": "ramu-right-talking.webm",
+      "width": 346,
+      "height": 720,
+      "frames": 103,
+      "bytes": 168687
+    },
+    {
+      "file": "ramu-left-walking.webm",
+      "width": 336,
+      "height": 720,
+      "frames": 74,
+      "bytes": 528385
+    },
+    {
+      "file": "ramu-right-walking.webm",
+      "width": 336,
+      "height": 720,
+      "frames": 74,
+      "bytes": 527709
+    },
+    {
+      "file": "ramu-left-stand.webm",
+      "width": 248,
+      "height": 720,
+      "frames": 47,
+      "bytes": 41458
+    },
+    {
+      "file": "ramu-right-stand.webm",
+      "width": 248,
+      "height": 720,
+      "frames": 47,
+      "bytes": 41350
+    }
+  ]
+}
