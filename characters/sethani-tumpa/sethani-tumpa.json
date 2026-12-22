@@ -1,0 +1,117 @@
+{
+  "character": "Sethani Tumpa (Seth Dhani Lala ki biwi)",
+  "format": "WebM VP9 transparent (yuva420p), no audio - TTS alag lagega",
+  "fps": 24,
+  "loop_rule": "har clip loop-trimmed, start-end frame match diff clips me recorded; jhatka = reject",
+  "note": "Standard 6 pehle (stand/talking/walking left+right flip), extra action uske baad. White-patch strict QC har frame.",
+  "clips": [
+    {
+      "file": "sethani-tumpa-left-ghar-kaam.webm",
+      "width": 614,
+      "height": 720,
+      "frames": 54,
+      "fps": 24,
+      "bytes": 559456,
+      "loop_start_end_diff": 1.79
+    },
+    {
+      "file": "sethani-tumpa-left-khana-banana.webm",
+      "width": 386,
+      "height": 720,
+      "frames": 57,
+      "fps": 30,
+      "bytes": 304726,
+      "loop_start_end_diff": 0.87
+    },
+    {
+      "file": "sethani-tumpa-left-khana-parosna.webm",
+      "width": 568,
+      "height": 720,
+      "frames": 95,
+      "fps": 30,
+      "bytes": 479444,
+      "loop_start_end_diff": 0.87
+    },
+    {
+      "file": "sethani-tumpa-left-stand.webm",
+      "width": 316,
+      "height": 720,
+      "frames": 48,
+      "fps": 24,
+      "bytes": 263620,
+      "loop_start_end_diff": 3.8
+    },
+    {
+      "file": "sethani-tumpa-left-talking.webm",
+      "width": 386,
+      "height": 720,
+      "frames": 106,
+      "fps": 24,
+      "bytes": 458201,
+      "loop_start_end_diff": 2.25
+    },
+    {
+      "file": "sethani-tumpa-left-walking.webm",
+      "width": 404,
+      "height": 720,
+      "frames": 50,
+      "fps": 24,
+      "bytes": 514709,
+      "loop_start_end_diff": 1.83
+    },
+    {
+      "file": "sethani-tumpa-right-ghar-kaam.webm",
+      "width": 614,
+      "height": 720,
+      "frames": 54,
+      "fps": 24,
+      "bytes": 552473,
+      "loop_start_end_diff": 1.79
+    },
+    {
+      "file": "sethani-tumpa-right-khana-banana.webm",
+      "width": 386,
+      "height": 720,
+      "frames": 57,
+      "fps": 30,
+      "bytes": 302329,
+      "loop_start_end_diff": 0.87
+    },
+    {
+      "file": "sethani-tumpa-right-khana-parosna.webm",
+      "width": 568,
+      "height": 720,
+      "frames": 95,
+      "fps": 30,
+      "bytes": 478310,
+      "loop_start_end_diff": 0.87
+    },
+    {
+      "file": "sethani-tumpa-right-stand.webm",
+      "width": 316,
+      "height": 720,
+      "frames": 48,
+      "fps": 24,
+      "bytes": 264724,
+      "loop_start_end_diff": 3.8
+    },
+    {
+      "file": "sethani-tumpa-right-talking.webm",
+      "width": 386,
+      "height": 720,
+      "frames": 106,
+      "fps": 24,
+      "bytes": 461973,
+      "loop_start_end_diff": 2.25
+    },
+    {
+      "file": "sethani-tumpa-right-walking.webm",
+      "width": 404,
+      "height": 720,
+      "frames": 50,
+      "fps": 24,
+      "bytes": 513401,
+      "loop_start_end_diff": 1.83
+    }
+  ]
+}
