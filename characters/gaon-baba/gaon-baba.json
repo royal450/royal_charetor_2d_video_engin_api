@@ -11,6 +11,16 @@
   "note": "Talking sirf sitting hai (peepal ke neeche gyan). Face+haath ek hi direction, flip se left/right.",
   "clips": [
     {
+      "file": "gaon-baba-left-khana-khana.webm",
+      "width": 756,
+      "height": 720,
+      "frames": 37,
+      "fps": 24,
+      "bytes": 456320,
+      "loop_start_end_diff": 4.58,
+      "source": "Google Flow eating video, baith ke thali se khana"
+    },
+    {
       "file": "gaon-baba-left-sitting-talking.webm",
       "width": 658,
       "height": 720,
@@ -30,6 +40,16 @@
       "height": 720,
       "frames": 60,
       "bytes": 578487
+    },
+    {
+      "file": "gaon-baba-right-khana-khana.webm",
+      "width": 756,
+      "height": 720,
+      "frames": 37,
+      "fps": 24,
+      "bytes": 461411,
+      "loop_start_end_diff": 4.58,
+      "source": "Google Flow eating video, baith ke thali se khana"
     },
     {
       "file": "gaon-baba-right-sitting-talking.webm",
@@ -52,5 +72,6 @@
       "frames": 60,
       "bytes": 587528
     }
-  ]
+  ],
+  "eating_note": "Baith ke khana-khana clip 2026-12-22 Flow se bana, loop bina jhatka. Ramu eating redo baki (Flow video galat ladka character). Sethani Tumpa eating credit refresh 23 Dec 2026 9:49 IST ke baad baki."
 }

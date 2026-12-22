@@ -4,6 +4,16 @@
   "fps": 24,
   "clips": [
     {
+      "file": "harilal-left-khana-khana.webm",
+      "width": 514,
+      "height": 720,
+      "frames": 36,
+      "fps": 24,
+      "bytes": 207612,
+      "loop_start_end_diff": 1.93,
+      "source": "Google Flow eating video, baith ke thali se khana"
+    },
+    {
       "file": "harilal-left-stand.webm",
       "width": 214,
       "height": 624,
@@ -30,6 +40,16 @@
       "height": 630,
       "frames": 74,
       "bytes": 372880
+    },
+    {
+      "file": "harilal-right-khana-khana.webm",
+      "width": 514,
+      "height": 720,
+      "frames": 36,
+      "fps": 24,
+      "bytes": 209853,
+      "loop_start_end_diff": 1.93,
+      "source": "Google Flow eating video, baith ke thali se khana"
     },
     {
       "file": "harilal-right-stand.webm",
@@ -109,5 +129,6 @@
       "frames": 74,
       "bytes": 516649
     }
-  ]
+  ],
+  "eating_note": "Baith ke khana-khana clip 2026-12-22 Flow se bana, loop bina jhatka. Ramu eating redo baki (Flow video galat ladka character). Sethani Tumpa eating credit refresh 23 Dec 2026 9:49 IST ke baad baki."
 }
