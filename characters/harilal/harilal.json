@@ -1,0 +1,49 @@
+{
+  "character": "Harilal",
+  "format": "WebM VP9 transparent (yuva420p), no audio - TTS alag lagega",
+  "fps": 24,
+  "clips": [
+    {
+      "file": "harilal-left-talking.webm",
+      "width": 210,
+      "height": 624,
+      "frames": 111,
+      "bytes": 207880
+    },
+    {
+      "file": "harilal-right-talking.webm",
+      "width": 210,
+      "height": 624,
+      "frames": 111,
+      "bytes": 208860
+    },
+    {
+      "file": "harilal-left-walking.webm",
+      "width": 324,
+      "height": 630,
+      "frames": 74,
+      "bytes": 372880
+    },
+    {
+      "file": "harilal-right-walking.webm",
+      "width": 324,
+      "height": 630,
+      "frames": 74,
+      "bytes": 370495
+    },
+    {
+      "file": "harilal-left-stand.webm",
+      "width": 214,
+      "height": 624,
+      "frames": 47,
+      "bytes": 77511
+    },
+    {
+      "file": "harilal-right-stand.webm",
+      "width": 214,
+      "height": 624,
+      "frames": 47,
+      "bytes": 77819
+    }
+  ]
+}
