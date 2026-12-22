@@ -1,0 +1,56 @@
+{
+  "character": "Gaon Baba (sadhu)",
+  "format": "WebM VP9 transparent (yuva420p), no audio - TTS alag lagega",
+  "fps": 24,
+  "source_video": "gaon-baba-stand-sit-talk-walk-10s.mp4 (10s, 1280x720, white bg)",
+  "cuts": {
+    "stand": "0-2.0s",
+    "sitting-talking": "2.5-7.5s",
+    "walking": "7.5-10.0s"
+  },
+  "note": "Talking sirf sitting hai (peepal ke neeche gyan). Face+haath ek hi direction, flip se left/right.",
+  "clips": [
+    {
+      "file": "gaon-baba-left-sitting-talking.webm",
+      "width": 658,
+      "height": 720,
+      "frames": 120,
+      "bytes": 551438
+    },
+    {
+      "file": "gaon-baba-left-stand.webm",
+      "width": 266,
+      "height": 720,
+      "frames": 48,
+      "bytes": 56616
+    },
+    {
+      "file": "gaon-baba-left-walking.webm",
+      "width": 324,
+      "height": 720,
+      "frames": 60,
+      "bytes": 578487
+    },
+    {
+      "file": "gaon-baba-right-sitting-talking.webm",
+      "width": 658,
+      "height": 720,
+      "frames": 120,
+      "bytes": 546952
+    },
+    {
+      "file": "gaon-baba-right-stand.webm",
+      "width": 266,
+      "height": 720,
+      "frames": 48,
+      "bytes": 56957
+    },
+    {
+      "file": "gaon-baba-right-walking.webm",
+      "width": 324,
+      "height": 720,
+      "frames": 60,
+      "bytes": 587528
+    }
+  ]
+}
