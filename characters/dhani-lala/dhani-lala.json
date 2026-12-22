@@ -10,46 +10,103 @@
   },
   "clips": [
     {
+      "file": "dhani-lala-left-stand-thaili.webm",
+      "width": 430,
+      "height": 720,
+      "frames": 48,
+      "bytes": 123382
+    },
+    {
       "file": "dhani-lala-left-stand.webm",
       "width": 304,
       "height": 720,
       "frames": 48,
-      "bytes": 78548
+      "bytes": 76244
+    },
+    {
+      "file": "dhani-lala-left-talking-thaili-100.webm",
+      "width": 580,
+      "height": 720,
+      "frames": 90,
+      "bytes": 508455
+    },
+    {
+      "file": "dhani-lala-left-talking-thaili.webm",
+      "width": 500,
+      "height": 720,
+      "frames": 90,
+      "bytes": 490360
     },
     {
       "file": "dhani-lala-left-talking.webm",
       "width": 442,
       "height": 720,
       "frames": 90,
-      "bytes": 324344
+      "bytes": 318470
+    },
+    {
+      "file": "dhani-lala-left-walking-thaili.webm",
+      "width": 500,
+      "height": 720,
+      "frames": 60,
+      "bytes": 732577
     },
     {
       "file": "dhani-lala-left-walking.webm",
       "width": 390,
       "height": 720,
       "frames": 60,
-      "bytes": 497723
+      "bytes": 504574
+    },
+    {
+      "file": "dhani-lala-right-stand-thaili.webm",
+      "width": 430,
+      "height": 720,
+      "frames": 48,
+      "bytes": 120430
     },
     {
       "file": "dhani-lala-right-stand.webm",
       "width": 304,
       "height": 720,
       "frames": 48,
-      "bytes": 78388
+      "bytes": 76181
+    },
+    {
+      "file": "dhani-lala-right-talking-thaili-100.webm",
+      "width": 580,
+      "height": 720,
+      "frames": 90,
+      "bytes": 511642
+    },
+    {
+      "file": "dhani-lala-right-talking-thaili.webm",
+      "width": 500,
+      "height": 720,
+      "frames": 90,
+      "bytes": 495553
     },
     {
       "file": "dhani-lala-right-talking.webm",
       "width": 442,
       "height": 720,
       "frames": 90,
-      "bytes": 324307
+      "bytes": 318785
+    },
+    {
+      "file": "dhani-lala-right-walking-thaili.webm",
+      "width": 500,
+      "height": 720,
+      "frames": 60,
+      "bytes": 735998
     },
     {
       "file": "dhani-lala-right-walking.webm",
       "width": 390,
       "height": 720,
       "frames": 60,
-      "bytes": 493127
+      "bytes": 499803
     }
-  ]
+  ],
+  "prop_clips": "thaili/100rs script me aaye to yahi clip lagega: walking-thaili, talking-thaili-100, stand-thaili (left/right)"
 }

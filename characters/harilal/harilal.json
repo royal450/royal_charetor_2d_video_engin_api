@@ -4,18 +4,25 @@
   "fps": 24,
   "clips": [
     {
+      "file": "harilal-left-stand.webm",
+      "width": 214,
+      "height": 624,
+      "frames": 47,
+      "bytes": 77511
+    },
+    {
+      "file": "harilal-left-talking-100.webm",
+      "width": 360,
+      "height": 624,
+      "frames": 111,
+      "bytes": 366954
+    },
+    {
       "file": "harilal-left-talking.webm",
       "width": 210,
       "height": 624,
       "frames": 111,
       "bytes": 207880
-    },
-    {
-      "file": "harilal-right-talking.webm",
-      "width": 210,
-      "height": 624,
-      "frames": 111,
-      "bytes": 208860
     },
     {
       "file": "harilal-left-walking.webm",
@@ -25,25 +32,32 @@
       "bytes": 372880
     },
     {
-      "file": "harilal-right-walking.webm",
-      "width": 324,
-      "height": 630,
-      "frames": 74,
-      "bytes": 370495
-    },
-    {
-      "file": "harilal-left-stand.webm",
-      "width": 214,
-      "height": 624,
-      "frames": 47,
-      "bytes": 77511
-    },
-    {
       "file": "harilal-right-stand.webm",
       "width": 214,
       "height": 624,
       "frames": 47,
       "bytes": 77819
+    },
+    {
+      "file": "harilal-right-talking-100.webm",
+      "width": 360,
+      "height": 624,
+      "frames": 111,
+      "bytes": 367999
+    },
+    {
+      "file": "harilal-right-talking.webm",
+      "width": 210,
+      "height": 624,
+      "frames": 111,
+      "bytes": 208860
+    },
+    {
+      "file": "harilal-right-walking.webm",
+      "width": 324,
+      "height": 630,
+      "frames": 74,
+      "bytes": 370495
     }
   ],
   "majdur_source_video": "harilal-majdur-3-actions-10s-white.mp4 (10s, 1280x720, white bg)",
