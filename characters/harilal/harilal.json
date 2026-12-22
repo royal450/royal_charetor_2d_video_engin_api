@@ -45,5 +45,55 @@
       "frames": 47,
       "bytes": 77819
     }
+  ],
+  "majdur_source_video": "harilal-majdur-3-actions-10s-white.mp4 (10s, 1280x720, white bg)",
+  "majdur_cuts": {
+    "lakdi-utaarna": "0-3.08s",
+    "anaj-dhona": "3.29-6.29s",
+    "lakdi-kaatna": "6.42-10s"
+  },
+  "majdur_clips": [
+    {
+      "file": "harilal-left-anaj-dhona.webm",
+      "width": 608,
+      "height": 720,
+      "frames": 72,
+      "bytes": 460056
+    },
+    {
+      "file": "harilal-left-lakdi-kaatna.webm",
+      "width": 648,
+      "height": 720,
+      "frames": 86,
+      "bytes": 569611
+    },
+    {
+      "file": "harilal-left-lakdi-utaarna.webm",
+      "width": 570,
+      "height": 720,
+      "frames": 74,
+      "bytes": 517873
+    },
+    {
+      "file": "harilal-right-anaj-dhona.webm",
+      "width": 608,
+      "height": 720,
+      "frames": 72,
+      "bytes": 463368
+    },
+    {
+      "file": "harilal-right-lakdi-kaatna.webm",
+      "width": 648,
+      "height": 720,
+      "frames": 86,
+      "bytes": 569878
+    },
+    {
+      "file": "harilal-right-lakdi-utaarna.webm",
+      "width": 570,
+      "height": 720,
+      "frames": 74,
+      "bytes": 516649
+    }
   ]
 }
