@@ -1,0 +1,55 @@
+{
+  "character": "Seth Dhani Lala",
+  "format": "WebM VP9 transparent (yuva420p), no audio - TTS alag lagega",
+  "fps": 24,
+  "source_video": "seth-dhani-lala-stand-talk-walk-10s.mp4 (10s, 1280x720)",
+  "cuts": {
+    "stand": "0-2.0s",
+    "talking": "2.08-6.67s",
+    "walking": "7.42-10.0s"
+  },
+  "clips": [
+    {
+      "file": "dhani-lala-left-stand.webm",
+      "width": 352,
+      "height": 720,
+      "frames": 48,
+      "bytes": 78887
+    },
+    {
+      "file": "dhani-lala-left-talking.webm",
+      "width": 436,
+      "height": 720,
+      "frames": 110,
+      "bytes": 418006
+    },
+    {
+      "file": "dhani-lala-left-walking.webm",
+      "width": 370,
+      "height": 720,
+      "frames": 62,
+      "bytes": 595113
+    },
+    {
+      "file": "dhani-lala-right-stand.webm",
+      "width": 352,
+      "height": 720,
+      "frames": 48,
+      "bytes": 79813
+    },
+    {
+      "file": "dhani-lala-right-talking.webm",
+      "width": 436,
+      "height": 720,
+      "frames": 110,
+      "bytes": 418384
+    },
+    {
+      "file": "dhani-lala-right-walking.webm",
+      "width": 370,
+      "height": 720,
+      "frames": 62,
+      "bytes": 594851
+    }
+  ]
+}
