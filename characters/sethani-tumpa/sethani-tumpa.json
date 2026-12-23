@@ -24,6 +24,16 @@
       "loop_start_end_diff": 0.87
     },
     {
+      "file": "sethani-tumpa-left-khana-khana.webm",
+      "width": 638,
+      "height": 720,
+      "frames": 78,
+      "fps": 24,
+      "bytes": 713398,
+      "loop_start_end_diff": 0.85,
+      "source": "Google Flow eating video 2026-12-23, baith ke thali se khana, ping-pong loop"
+    },
+    {
       "file": "sethani-tumpa-left-khana-parosna.webm",
       "width": 568,
       "height": 720,
@@ -78,6 +88,16 @@
       "loop_start_end_diff": 0.87
     },
     {
+      "file": "sethani-tumpa-right-khana-khana.webm",
+      "width": 638,
+      "height": 720,
+      "frames": 78,
+      "fps": 24,
+      "bytes": 715849,
+      "loop_start_end_diff": 0.85,
+      "source": "Google Flow eating video 2026-12-23, baith ke thali se khana, ping-pong loop"
+    },
+    {
       "file": "sethani-tumpa-right-khana-parosna.webm",
       "width": 568,
       "height": 720,
@@ -113,5 +133,6 @@
       "bytes": 513401,
       "loop_start_end_diff": 1.83
     }
-  ]
+  ],
+  "eating_note": "Baith ke khana-khana clip 2026-12-23 Flow se bana (credit refresh ke baad), asal character, loop bina jhatka, white-patch QC pass."
 }
