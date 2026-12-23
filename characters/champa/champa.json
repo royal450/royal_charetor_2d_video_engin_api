@@ -1,0 +1,130 @@
+{
+  "character": "Champa (Harilal ki patni)",
+  "format": "WebM VP9 transparent (yuva420p), no audio - TTS alag lagega",
+  "fps": 24,
+  "source_video": "champa-source-10s.mp4 (Gemini, 10s, 1280x720, white bg)",
+  "cuts": {
+    "stand": "frame 0-48 (0-2.0s), face right = original right",
+    "talking": "frame 49-119 (2.04-4.96s), face right = original right",
+    "walking": "frame 160-184 (6.67-7.67s) gait cycle x2, profile left = original left, stabilized walk-in-place"
+  },
+  "direction_note": "TALKING MISMATCH source me: munh right, utha haath left taraf gesture karta hai. Naam munh se rakha hai (right-talking original, flip left). Scene me lagate time ye dhyaan rakhna, warna naya take chahiye.",
+  "loop_rule": "har clip loop-trimmed, start-end diff recorded; jhatka = reject",
+  "qc": "white-patch strict QC har frame (alpha flood-fill + white_fix), encode ke baad decode karke metrics qc_per_frame me",
+  "clips": [
+    {
+      "file": "champa-left-stand.webm",
+      "width": 196,
+      "height": 720,
+      "frames": 48,
+      "fps": 24,
+      "duration_s": 2.0,
+      "bytes": 55961,
+      "loop_start_end_diff": 0.49,
+      "qc_per_frame": {
+        "semiW": 36.8,
+        "edgeW": 2.3,
+        "pocket": 0.0,
+        "bottom": 7.4,
+        "pureW": 0.0,
+        "opaque": 72145.6,
+        "alpha0": 65389.2
+      }
+    },
+    {
+      "file": "champa-left-talking.webm",
+      "width": 334,
+      "height": 720,
+      "frames": 70,
+      "fps": 24,
+      "duration_s": 2.92,
+      "bytes": 222946,
+      "loop_start_end_diff": 0.45,
+      "qc_per_frame": {
+        "semiW": 20.9,
+        "edgeW": 7.0,
+        "pocket": 0.0,
+        "bottom": 10.5,
+        "pureW": 0.8,
+        "opaque": 73199.6,
+        "alpha0": 163047.8
+      }
+    },
+    {
+      "file": "champa-left-walking.webm",
+      "width": 284,
+      "height": 720,
+      "frames": 48,
+      "fps": 24,
+      "duration_s": 2.0,
+      "bytes": 257864,
+      "loop_start_end_diff": 3.03,
+      "qc_per_frame": {
+        "semiW": 19.0,
+        "edgeW": 6.7,
+        "pocket": 0.0,
+        "bottom": 10.8,
+        "pureW": 0.8,
+        "opaque": 74028.3,
+        "alpha0": 126509.6
+      }
+    },
+    {
+      "file": "champa-right-stand.webm",
+      "width": 196,
+      "height": 720,
+      "frames": 48,
+      "fps": 24,
+      "duration_s": 2.0,
+      "bytes": 56248,
+      "loop_start_end_diff": 0.49,
+      "qc_per_frame": {
+        "semiW": 35.9,
+        "edgeW": 2.9,
+        "pocket": 0.0,
+        "bottom": 8.9,
+        "pureW": 0.1,
+        "opaque": 72121.1,
+        "alpha0": 65270.8
+      }
+    },
+    {
+      "file": "champa-right-talking.webm",
+      "width": 334,
+      "height": 720,
+      "frames": 70,
+      "fps": 24,
+      "duration_s": 2.92,
+      "bytes": 221015,
+      "loop_start_end_diff": 0.45,
+      "qc_per_frame": {
+        "semiW": 20.6,
+        "edgeW": 6.1,
+        "pocket": 0.0,
+        "bottom": 10.8,
+        "pureW": 0.6,
+        "opaque": 73168.6,
+        "alpha0": 163081.6
+      }
+    },
+    {
+      "file": "champa-right-walking.webm",
+      "width": 284,
+      "height": 720,
+      "frames": 48,
+      "fps": 24,
+      "duration_s": 2.0,
+      "bytes": 257171,
+      "loop_start_end_diff": 3.03,
+      "qc_per_frame": {
+        "semiW": 17.8,
+        "edgeW": 6.9,
+        "pocket": 0.0,
+        "bottom": 11.1,
+        "pureW": 0.8,
+        "opaque": 74044.8,
+        "alpha0": 126448.5
+      }
+    }
+  ]
+}
